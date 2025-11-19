@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;700&display=swap');
+
+body {
+  font-family: 'SF Pro Display', sans-serif;
+  background: #ffeff7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #ff6b9a;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ff6b9a;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #ff4c7a;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #ff3d6d;
+  min-height: 30px;
+}
